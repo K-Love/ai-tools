@@ -38,7 +38,7 @@ def publish_to_github():
     print("✓ Ready to push!")
     print("\nNext steps:")
     print("1. Create a new GitHub repository")
-    print("2. Run: git remote add origin https://github.com/YOUR-USERNAME/YOUR-REPO.git")
+    print("2. Run: git remote add origin https://github.com/K-Love/ai-tools.git")
     print("3. Run: git push -u origin main")
     print("4. Enable GitHub Pages in repo settings (Settings > Pages > Source: main branch)")
     print("5. Your pages will be live at: https://YOUR-USERNAME.github.io/YOUR-REPO/")
